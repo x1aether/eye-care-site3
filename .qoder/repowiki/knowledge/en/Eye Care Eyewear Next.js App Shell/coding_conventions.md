@@ -1,0 +1,4 @@
+- All imports from within the project use the `@/` absolute path alias mapped to `./src/*` instead of relative paths.
+- Styling is done exclusively with Tailwind utility classes referencing the shared `luxury.*` color tokens, `font-display`, and `shadow-luxury` / `backdrop-glass` utilities defined in the root config.
+- TypeScript files are strict with noEmit and isolatedModules; any usage is allowed but unused vars/args must be prefixed with `_`.
+- React hooks dependency arrays are flagged as warnings rather than errors, encouraging explicit opt-out over silent suppression.

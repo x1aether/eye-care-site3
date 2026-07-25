@@ -1,0 +1,5 @@
+- Every record carries a stable string `id` field used as the primary key across entities.
+- Timestamps use ISO-8601 UTC strings (`2026-01-01T00:00:00.000Z`) on `createdAt` and `updatedAt` fields.
+- Products expose boolean publication flags (`isPublished`, `isHidden`, `isNewArrival`, `isBestSeller`, `isFeatured`) alongside numeric `price`/`salePrice` and computed `discount` percentage.
+- Cross-entity links are expressed as plain string IDs (e.g. `relatedProductIds`, `brand`, `category`) rather than embedded objects.
+- Files that represent collections are top-level JSON arrays; configuration-like data (`settings.json`) is a single root object.

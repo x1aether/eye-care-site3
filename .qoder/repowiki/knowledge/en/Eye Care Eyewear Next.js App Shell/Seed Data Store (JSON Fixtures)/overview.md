@@ -1,0 +1,1 @@
+Flat JSON fixtures providing the initial catalog, users, orders, cart, wishlist, notifications, settings, and image library for the Eye Care eyewear e-commerce demo.

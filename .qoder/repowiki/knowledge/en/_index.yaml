@@ -1,0 +1,35 @@
+# 知识卡导出索引文件
+schema_version: 1
+locale: en-US
+branch: Q0DeR-MaG1C-BrAnCh-Fo2-NoN-GiT-Or-No-C0MmIt
+nodes_managed: true
+exported_at: "2026-07-15T17:05:11Z"
+modules:
+    "":
+        dir_name: Eye Care Eyewear Next.js App Shell
+        title: Eye Care Eyewear Next.js App Shell
+        scope:
+            - package.json
+            - next.config.ts
+            - tailwind.config.ts
+            - postcss.config.mjs
+            - tsconfig.json
+            - .eslintrc.json
+            - .gitignore
+            - TODO.md
+            - .env
+            - package-lock.json
+        source_files: []
+        children:
+            - static_assets
+        depends_on: []
+        related_to: []
+    static_assets:
+        dir_name: Seed Data Store (JSON Fixtures)
+        title: Seed Data Store (JSON Fixtures)
+        scope:
+            - data/
+        source_files: []
+        children: []
+        depends_on: []
+        related_to: []

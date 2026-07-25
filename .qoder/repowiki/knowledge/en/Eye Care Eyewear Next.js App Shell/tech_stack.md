@@ -1,0 +1,1 @@
+Next.js 15 with React 19, TypeScript 5.7 (strict, bundler module resolution), Tailwind CSS 3.4 + PostCSS/Autoprefixer, ESLint via `eslint-config-next`, MongoDB driver for server actions, bcryptjs for password hashing, Framer Motion for animations, clsx/tailwind-merge for className composition, and Lucide React icons.

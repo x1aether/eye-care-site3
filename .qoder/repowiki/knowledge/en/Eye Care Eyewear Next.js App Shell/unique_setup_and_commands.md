@@ -1,0 +1,1 @@
+Run `npm run dev` to start the Next.js dev server (hot-reloads across all children); `npm run build` then `npm run start` for production; `npm run lint` runs ESLint against the whole tree.

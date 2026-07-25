@@ -1,0 +1,1 @@
+Next.js 15 monorepo root that wires the eyewear e-commerce demo together via shared TypeScript, Tailwind theme, ESLint rules, and MongoDB/Unsplash image configuration.
